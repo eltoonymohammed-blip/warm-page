@@ -1,8 +1,6 @@
-const VERSION = '2026-12-30-6';
+const VERSION = '2026-12-30-7';
 const CACHE = 'lolo-' + VERSION;
-
 self.addEventListener('install', function () { self.skipWaiting(); });
-
 self.addEventListener('activate', function (event) {
     event.waitUntil((async function () {
         const keys = await caches.keys();
@@ -10,7 +8,6 @@ self.addEventListener('activate', function (event) {
         await self.clients.claim();
     })());
 });
-
 self.addEventListener('fetch', function (event) {
     const request = event.request;
     if (request.method !== 'GET') return;
