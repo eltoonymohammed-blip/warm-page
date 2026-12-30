@@ -1,6 +1,4 @@
-/*  عشان أي ريفريش يجيب الكود الجديد: الشبكة الأول، والكاش احتياطي بس.
-    وأي كاش قديم بيتمسح أول ما النسخة الجديدة تشتغل.  */
-const VERSION = '2026-12-30-3';
+const VERSION = '2026-12-30-5';
 const CACHE = 'lolo-' + VERSION;
 
 self.addEventListener('install', function () {
